@@ -1071,3 +1071,8 @@ Part 2 with a hashmap to parse tge input number and
 the indices of its digits.
 All the test for both parts (incl. solution)
 run on my phone in 90 ms! :O
+
+== 2026
+
+=== Day 1, Top-3
+
