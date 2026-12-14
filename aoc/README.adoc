@@ -1074,5 +1074,43 @@ run on my phone in 90 ms! :O
 
 == 2026
 
+Another year, and a lot of changes.
+Still interested in the mobile dev challange, but
+now through tailscale to a laptop, and then all in
+termux and tmux so I can hop from mobile to PC.
+Still, ACode and Xed look good, may try them out as well.
+
+I will try out Zig this year.
+For real this time.
+
 === Day 1, Top-3
+
+Getting started with zig. Intereating that zig init creates
+`main.zig` and `root.sig`. But root.zig is kind of like
+`lib.rs` ...
+I didn't want to go with the full module, but stick first
+to a single file. Neet that `test` works both on module
+and single file.
+Compared to Go, the inline tests are nice for theae small
+tasks, not aure about bigger code-bases.
+
+Some sick days later... Mam, this has been the slowest I ever
+ramped up with a language. For reading in a file and converting
+into numbers, using a hashmap, required more reaf into allocators
+(so many types of them, but also a nice `std.testing.allocator`,
+new reader  "interface", the error unions with `try` ... All
+actually makes sense, and gives leser focused control. Still a bit
+fustrating, if not needed, because a line of Linux command gives
+back the result quick enough.
+
+```
+sort input | uniq -c | sort | head -n3 | awk 'BEGIN {m=1} {m*=$2}; END {print m}'
+```
+
+Nevertheless, I start to see the prod-side potential, because the
+errors made it always clear what actually failed.
+Still, strange getting used to this hi-lowlevel lang.
+I mean `{any}` format feels super hilevel, But then compime generics feels brake down at parapetrizing ordeeing fn whinch requires a normal fn.
+Feels like intent getting lost among error handling/mechanics.
+But this after 1 zig orogram on a phone...
 
